@@ -1,0 +1,42 @@
+#dashboard_main{
+    display: flex;
+    justify-content: space-between;
+    gap: 50px;
+    width: 100%;
+}
+
+.infoContainer{
+    width: 100%;
+}
+
+.info{
+    width:30%
+}
+
+.DashGraph{
+    width: 100%;
+}
+
+@media (max-width: 768px) {
+
+#dashboard_main{
+    display: flex;
+    flex-direction: column;
+}
+
+.DashGraph{
+    width: 90vw;
+}
+
+.DashCard{
+    width: 100vw;
+}
+
+.infoContainer{
+    width: 100%;
+}
+
+.info{
+    width:100%
+}
+}

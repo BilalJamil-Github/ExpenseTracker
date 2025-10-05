@@ -1,0 +1,44 @@
+.vae-container { font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; color: #1f2937; padding: 20px; max-width: 980px; margin: 24px auto; }
+.vae-header h1 { margin: 0; font-size: 1.6rem; }
+.vae-sub { margin: 4px 0 12px; color: #6b7280; }
+
+
+.vae-controls { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; margin-bottom: 14px; }
+.vae-search { flex: 1 1 240px; }
+.vae-search input { width: 100%; padding: 10px 12px; border-radius: 10px; border: 1px solid #e5e7eb; font-size: 0.95rem; box-shadow: 0 1px 2px rgba(16,24,40,0.02); }
+
+
+.vae-filters { display: flex; gap: 8px; }
+.vae-filters select { padding: 9px 10px; border-radius: 8px; border: 1px solid #e5e7eb; background: white; }
+
+
+.vae-summary { display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; gap: 12px; }
+.vae-total { background: linear-gradient(90deg,#eef2ff,#f8fafc); padding: 10px 14px; border-radius: 12px; display: inline-flex; gap: 10px; align-items: baseline; }
+.vae-total span { color: #6b7280; font-size: 0.9rem; }
+.vae-total strong { font-size: 1.08rem; }
+.vae-count { color: #6b7280; }
+
+
+.vae-list { display: grid; gap: 12px; }
+.vae-card { display: flex; justify-content: space-between; align-items: center; padding: 12px; border-radius: 10px; border: 1px solid #f1f5f9; background: #fff; box-shadow: 0 6px 18px rgba(2,6,23,0.03); }
+.vae-title { margin: 0 0 6px 0; font-size: 1rem; }
+.vae-meta { display:flex; gap:8px; color:#6b7280; font-size:0.86rem; }
+.vae-cat { background:#f1f5f9; padding:4px 8px; border-radius:999px; }
+.vae-date { opacity:0.9 }
+
+
+.vae-amount { font-weight:700; font-size:1rem; }
+
+.vae-trash { font-weight:600; font-size:1.5rem; cursor: pointer; }
+
+.vae-card-right{display: flex; gap: 50px;}
+
+.vae-empty { padding: 40px; text-align: center; color: #9ca3af; background: #fbfbfb; border-radius: 10px; }
+
+
+.vae-footer { margin-top: 16px; color:#9ca3af; text-align:center; }
+
+@media (max-width: 640px) {
+.vae-controls { flex-direction: column; align-items: stretch; }
+.vae-total { width: 100%; justify-content: space-between; }
+}
